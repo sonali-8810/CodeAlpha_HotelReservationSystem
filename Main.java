@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-public class Task4 {
+public class Main {
     static Scanner scanner = new Scanner(System.in);
     
     static class Room implements Serializable {
